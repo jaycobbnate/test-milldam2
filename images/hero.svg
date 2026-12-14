@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" role="img" aria-label="통밀 깜파뉴">
+  <rect width="800" height="500" fill="#fbebc8"/>
+  <circle cx="400" cy="270" r="230" fill="#f7c873" opacity=".5"/>
+  <ellipse cx="400" cy="420" rx="260" ry="24" fill="#a8672a" opacity=".25"/>
+  <path d="M130 360C130 190 270 110 400 110S670 190 670 360C670 430 590 440 400 440S130 430 130 360Z" fill="#c98238" stroke="#8a5420" stroke-width="6"/>
+  <g fill="none" stroke="#f6dca4" stroke-width="14" stroke-linecap="round">
+    <path d="M300 160C312 220 330 270 348 310"/><path d="M395 135C407 210 425 280 443 330"/><path d="M490 160C502 220 520 270 538 310"/>
+  </g>
+</svg>
